@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\route\\assignments\\Assignment 5\\assignment5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C66DA0A-C08B-4DDB-B8F6-6AED2CAB2840}|assignment5\\assignment5.csproj|d:\\route\\assignments\\assignment 5\\assignment5\\assignment5\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C66DA0A-C08B-4DDB-B8F6-6AED2CAB2840}|assignment5\\assignment5.csproj|solutionrelative:assignment5\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C66DA0A-C08B-4DDB-B8F6-6AED2CAB2840}|assignment5\\assignment5.csproj|d:\\route\\assignments\\assignment 5\\assignment5\\assignment5\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C66DA0A-C08B-4DDB-B8F6-6AED2CAB2840}|assignment5\\assignment5.csproj|solutionrelative:assignment5\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C66DA0A-C08B-4DDB-B8F6-6AED2CAB2840}|assignment5\\assignment5.csproj|d:\\route\\assignments\\assignment 5\\assignment5\\assignment5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C66DA0A-C08B-4DDB-B8F6-6AED2CAB2840}|assignment5\\assignment5.csproj|solutionrelative:assignment5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "enum.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\Assignment 5\\assignment5\\assignment5\\enum.cs",
+              "RelativeDocumentMoniker": "assignment5\\enum.cs",
+              "ToolTip": "D:\\route\\assignments\\Assignment 5\\assignment5\\assignment5\\enum.cs",
+              "RelativeToolTip": "assignment5\\enum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T10:31:55.894Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\Assignment 5\\assignment5\\assignment5\\Program.cs",
+              "RelativeDocumentMoniker": "assignment5\\Program.cs",
+              "ToolTip": "D:\\route\\assignments\\Assignment 5\\assignment5\\assignment5\\Program.cs",
+              "RelativeToolTip": "assignment5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T10:16:47.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\Assignment 5\\assignment5\\assignment5\\Class1.cs",
+              "RelativeDocumentMoniker": "assignment5\\Class1.cs",
+              "ToolTip": "D:\\route\\assignments\\Assignment 5\\assignment5\\assignment5\\Class1.cs",
+              "RelativeToolTip": "assignment5\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T10:17:23.153Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
